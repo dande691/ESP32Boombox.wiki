@@ -1,4 +1,12 @@
-Is quite a simple, yet complicated state-based internet streaming that lets the user to choose a network they wanna use. at this moment it only supports MP3, but adding other codecs it quite easy.
+Streaming is used to play music from internet radio channels.
 
-### How does the states work?
+It works as follows:
+- Connects to an open WiFi network (chosen by user).
+- Connects to an internet radio server.
+- Receives HTTP events, and extracts audio data and metadata from it.
+- Parses the metadata and sanitizes the result (station name, artist, song etc.)
+- Send the audio data to the MP3 decoder.
+- Pushes the decoded audio to I2S buffer.
+
+### Simplified working diagram
 ![StreamingKaavio](https://github.com/user-attachments/assets/2afff31c-b707-43c1-be53-78928021bd0a)
