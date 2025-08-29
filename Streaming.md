@@ -12,5 +12,8 @@ It works as follows:
 - M3U and PLS playlist.
 - MP3 decoding.
 
+## Attention
+The code is mostly commented, some parts are uncommented either by not doing it when I coded it (rookie mistake) or it was simple enough for me to not need a comment.
+
 ### Simplified working diagram
 ![StreamingKaavio](https://github.com/user-attachments/assets/2afff31c-b707-43c1-be53-78928021bd0a)
