@@ -8,5 +8,9 @@ It works as follows:
 - Send the audio data to the MP3 decoder.
 - Pushes the decoded audio to I2S buffer.
 
+### Support
+- M3U and PLS playlist.
+- MP3 decoding.
+
 ### Simplified working diagram
 ![StreamingKaavio](https://github.com/user-attachments/assets/2afff31c-b707-43c1-be53-78928021bd0a)
