@@ -13,7 +13,7 @@ How to optimize the buffer and change the pins.
 
 How does the A2DP work.
 
-How does the Streaming work.
+[How does the Streaming work](https://github.com/dande691/ESP32Boombox/wiki/Streaming)
 
 ### Attention:
 This wiki is still WIP, so some info isn't there yet.
