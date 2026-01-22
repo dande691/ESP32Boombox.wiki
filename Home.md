@@ -22,7 +22,7 @@ you see fit, no pressure and good luck.
 - Classes used as namespaces for related functionality.
 - Procedural design preferred.
 - No unnecessary third-party libraries.
-- ESP-specific libraries instead of Arduino.
+- Native ESP-IDF integration.
 - No library style coding.
 - Seperation of Concern design.
 
@@ -34,7 +34,8 @@ you see fit, no pressure and good luck.
 - FreeRTOS Mutex for shared data.
 - Timeout-based Mutex acquisition with recovery.
 - Pre-allocated buggers at initialization.
-- Monitoring for devices.
+- Device monitoring.
+- Thermal throttling.
 - Panic variables recovery.
 - Memory monitoring to prevent overflow (Experiemental).
 - Watchdogs integration with pre-panic hooks.
@@ -48,6 +49,8 @@ you see fit, no pressure and good luck.
 - Some of the commonly use info is cached instead of being fetched on demand.
 - Header-only inlines for simple functions.
 - Utilizes 32-bit registers without padding (Mostly). 
+- No exceptions.
+- Shared esp_timer_get_time across loops.
 
 #### Expendability and Modifiability:
 - Addictional functions in commonly used modules like math and I2C for future usage.
@@ -57,17 +60,6 @@ you see fit, no pressure and good luck.
 - (Mostly)Well commented code.
 - Accurate changelog with reasoning in files.
 
-
-
-
-- Minimal STL dependency.
-- Utilizes 32-bit registers without padding.
-- RAII where applicable.
-- No exceptions.
-- Compile-time optimized.
-- Integer math over floating-point where possible.
-- (Mostly)Well coommented code.
-- Changelog per module.
 
 In this wiki I will tells you how why I chose this hardware, how the code works, how things are configures and how you can modify it easily to make it work as you wish it to.
 
