@@ -30,7 +30,7 @@ you see fit, no pressure and good luck.
 - Minimal STL dependency.
 - Enum classes for type safety.
 - Error handling.
-- Three-try retry with exponential backoff for critical errors.
+- Three-try retry with boot-loop mitigation for critical errors.
 - FreeRTOS Mutex for shared data.
 - Timeout-based Mutex acquisition with recovery.
 - Pre-allocated buggers at initialization.
