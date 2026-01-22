@@ -1,6 +1,6 @@
-Streaming is used to play music from internet radio channels.
+Internet radio streaming.
 
-It works as follows:
+### Functional overview
 - Connects to an open WiFi network (chosen by user).
 - Connects to an internet radio server.
 - Receives HTTP events, and extracts audio data and metadata from it.
@@ -10,6 +10,14 @@ It works as follows:
 
 ### Support
 - M3U and PLS playlist.
+- MP3 decoding.
+
+### Features
+- Non-blocking state machine.
+- Playlist parsing.
+- UTF-8 text sanitization.
+- ICY metadata support.
+- Supports M3U and PLS playlist.
 - MP3 decoding.
 
 ### Simplified working diagram
