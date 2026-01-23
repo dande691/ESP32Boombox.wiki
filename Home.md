@@ -10,7 +10,7 @@ fully implementing it.
 you see fit, no pressure and good luck.
 - I will fix, update, optimize and add features to this code with time.
 - Feel free to ask in Issues if you have any concerns or need help, no question is wrong.
-- Hateful, Arrogant, Racist, Sexist or in any way harmful responses in Issues are not accepted, you can have your own opinion but they don't belong here.
+- Hateful, arrogant, racist, sexist or in any way harmful responses in Issues are not accepted, you can have your own opinion but they don't belong here.
 
 ### Features (Universally):
 #### Style:
